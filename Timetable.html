@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #header{
+            background-color:chocolate;
+            color: whitesmoke;
+        }
+        #time{
+            background-color:seagreen;
+            color: whitesmoke;
+        }
+        h3{
+            color:brown;
+        }
+        .lunch{
+            background-color: coral;
+        }
+        .sub{
+            background-color: bisque;
+        }
+        #mock{
+            background-color: burlywood;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h3><u>Time Table</u></h3>
+        <table border="2px" cellspacing="2px" cellpadding="3px" style="font-size: small;">
+           <tr id="header">
+            <th>Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th >Wednesday</th>
+            <th >Thursday</th>
+            <th >Friday</th>
+            <th >Saturday</th>
+           </tr>
+           <tr class="sub">
+            <td id="time">9am-10am</td>
+            <td >Web Tech</td>
+            <td >Web Tech</td>
+            <td >Web Tech</td>
+            <td >Web Tech</td>
+            <td >Web Tech</td>
+            <td  id="mock" rowspan="7">MOCK</td>
+           </tr>
+           <tr class="sub">
+            <td id="time">10am-11am</td>
+            <td >JAVA</td>
+            <td >JAVA</td>
+            <td >JAVA</td>
+            <td >JAVA</td>
+            <td >JAVA</td>
+           </tr>
+           <tr class="sub">
+            <td id="time">11am-12am</td>
+            <td >SQL</td>
+            <td >SQL</td>
+            <td >SQL</td>
+            <td >SQL</td>
+            <td >SQL</td>
+           </tr>
+           <tr>
+            <td id="time">12pm-1pm</td>
+            <td class="lunch" colspan="5"><center>LUNCH</center></td>
+           
+           </tr>
+           <tr class="sub">
+            <td id="time">1pm-2pm</td>
+            <td>React JS</td>
+            <td>React JS</td>
+            <td>React JS</td>
+            <td>React JS</td>
+            <td>React JS</td>
+           </tr>
+           <tr class="sub">
+            <td id="time">2pm-3pm</td>
+            <td>Aptitude</td>
+            <td>Aptitude</td>
+            <td>Aptitude</td>
+            <td>Aptitude</td>
+            <td>Aptitude</td>
+           </tr>
+           <tr class="sub">
+            <td id="time">3pm-4pm</td>
+            <td>Programming</td>
+            <td>Programming</td>
+            <td>Programming</td>
+            <td>Programming</td>
+            <td>Programming</td>
+           </tr> 
+        </table>
+    </center>
+</body>
+</html>

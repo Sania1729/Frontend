@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+        nav{
+            /* border: 2px solid black; */
+            height: 100px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: lightpink;
+        }
+        #logo img{
+            height: 100px;
+        }
+        #logo a{
+            color: black;
+            text-decoration: none;
+        }
+        #logo,#search{
+            height: 100px;
+            width: 500px;
+             display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        input{
+            height: 40px;
+            width:250px;
+            border-radius: 8px;
+        }
+        button{
+            height: 50px;
+            width: 90px;
+            border-radius: 10px;
+        }
+        #container{
+            /* border: 2px solid blue; */
+            height: 780px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color:antiquewhite;
+        }
+        #photo1,#photo2,#photo3{
+            box-shadow: 0px 0px 15px deeppink;
+            height: 600px;
+            width: 550px;
+            border-radius: 20px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        #container img{
+            height: 600px;
+            width: 550px;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div id="logo" style="width: 800px;">
+            <img src="https://www.analyticssteps.com/backend/media/thumbnail/6743613/7557273_1606234814_nyka.jpg" alt="">
+            <a href="">Categories</a>
+            <a href="">Brands</a>
+            <a href="">Beauty Advice</a>
+            <a href="">Luxe</a>
+        </div>
+        <div id="search">
+            <input type="text" placeholder="Search">
+            <button>Sign in</button>
+        </div>
+    </nav>
+      <!-- <h1>Beauty Products..</h1> -->
+    <div id="container">
+        <div id="photo1">
+            <img src="./nykaa1.jpeg" alt="">
+        </div>
+        <div id="photo2">
+            <img src="https://images-static.nykaa.com/uploads/c695414f-f24e-48b8-a4ab-458318b7b85f.jpg?tr=cm-pad_resize,w-600" alt="">
+        </div>
+        <div id="photo3">
+            <img src="./nykaa2.jpeg" alt="">
+        </div>
+    </div>
+</body>
+</html>

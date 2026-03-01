@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 200px;
+            width: 200px;
+            border: 1px solid black;
+        }
+        .m1{
+            background-image:linear-gradient(#0B2D72,#0992C2,#0AC4E0,#F6E7BC);
+        }
+        .m2{
+            background-image: linear-gradient(to top right,#8100D1,#B500B2,#FF52A0,#FFA47F);
+        }
+        .m3{
+            background-image: linear-gradient(#360185 0%,#360185 25%,#8F0177 25%,#8F0177 50%,#DE1A58 50%,#DE1A58 75%,#F4B342 75%,#F4B342 100%);
+        }
+        .meth1{
+            background-image: radial-gradient(#FFDEB9,#FE6244,#DC0E0E,#62109F);
+        }
+        .meth2{
+            background-image: radial-gradient(#F25912 0%,#F25912 25%,#5C3E94 25%,#5C3E94 50%,#412B6B 50%,#412B6B 75%,#211832 75%,#211832 100%);
+        }
+        .meth3{
+            background-image: radial-gradient(circle, #511D43,#901E3E,#DC2525,#9BC09C);
+        }
+        .method1{
+            background-image: conic-gradient(#FFE3A9,#8CCDEB,#725CAD,#0B1D51);
+        }
+        .method2{
+            background-image: conic-gradient(#FFE3A9 0%,#FFE3A9 25%,#8CCDEB 25%,#8CCDEB 50%,#725CAD 50%,#725CAD 75%,#0B1D51 75%,#0B1D51 100%);
+        }
+    </style>
+</head>
+<body>
+    <h2>Linear Gradient</h2>
+    <table cellspacing="30px">
+        <tr>
+            <td>
+                <div class="m1"></div>
+            </td>
+            <td>
+                <div class="m2"></div>
+            </td>
+            <td>
+                <div class="m3"></div>
+            </td>
+        </tr>
+    </table>
+    <hr>
+    <h2>Radial Gradient</h2>
+     <table cellspacing="30px">
+        <tr>
+            <td>
+                <div class="meth1"></div>
+            </td>
+            <td>
+                <div class="meth2"></div>
+            </td>
+            <td>
+                <div class="meth3"></div>
+            </td>
+        </tr>
+    </table>
+    <hr>
+    <h2>Conic Gradient</h2>
+     <table cellspacing="30px">
+        <tr>
+            <td>
+                <div class="method1"></div>
+            </td>
+            <td>
+                <div class="method2"></div>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

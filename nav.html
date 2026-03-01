@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bolder;
+        }
+        nav{
+            height: 100px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: gold;
+        }
+        #logoblock,#menublock{
+            height: 100px;
+            width: 400px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        a{
+            text-decoration: none;
+            color: black;
+        }
+        #logoblock img{
+            mix-blend-mode:multiply;
+            height: 140px;
+        }
+       
+        #photoblock{
+            background-color: lightgrey;
+            height: 785px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        #left,#right{
+            height: 400px;
+            width: 400px;
+            border-radius: 30px;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0px 0px 12px black;
+        }
+        #photoblock img{
+            height: 400px;
+            width: 400px;
+            border-radius: 30px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div id="logoblock">
+            <img src="https://th.bing.com/th/id/OIP.UXg6pjKKe4dfs3Ngqi4CMQHaEK?w=322&h=181&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="">
+        </div>
+        <div id="menublock" style="width: 600px;">
+            <a href="">HOME</a>
+            <a href="">ABOUT</a>
+            <a href="">CONTACT</a>
+            <a href="">PROFILE</a>
+        </div>
+    </nav>
+<br>
+    <div id="photoblock">
+        <div id="left">
+            <img src="https://th.bing.com/th/id/OIP.lD1mCzjs0QZfd8NmGLxjRgHaHa?w=204&h=204&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="">
+        </div>
+        <div id="right">
+            <img style="height: 320px;width: 320px;" src="https://th.bing.com/th/id/OIP.p0BYQGLHSnSyWuQ4ywf6AwHaIM?w=169&h=187&c=7&r=0&o=7&dpr=1.4&pid=1.7&rm=3" alt="">
+        </div>
+    </div>
+</body>
+</html>

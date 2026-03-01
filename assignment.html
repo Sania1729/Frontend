@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navbar Design</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: black;
+        }
+
+        .container{
+            width: 55%;
+            margin: 150px auto;
+            background-color: white;
+            border: 8px solid white;
+        }
+
+        .navbar{
+            display: flex;
+            padding: 10px;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+           
+        }
+
+        .nav-left{
+            display: flex;
+            gap: 25px;
+            align-items: center; 
+        } 
+
+        .nav-left a{
+            text-decoration: none;
+            color: inherit;
+            font-size: 18px;
+        }
+
+        .search-box{
+            display: flex;
+            gap: 10px;
+        }
+
+        .search-box input{
+            padding: 12px 12px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+
+        .search-box button{
+            padding: 8px 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            cursor: pointer;
+        }
+
+        /* Dark Navbar */
+        .dark{
+            background-color:black;
+            color: white;
+        }
+
+        .dark .search-box input{
+            border: none;
+        }
+
+        .dark .search-box button{
+            background-color: transparent;
+            color: white;
+            border: 1px solid white;
+        }
+
+        /* Gradient Blue Navbar */
+        .gradient{
+            background-color: blue;
+            color: white;
+        }
+
+        .gradient .search-box input{
+            border: none;
+        }
+
+        .gradient .search-box button{
+            background-color: transparent;
+            color: white;
+            border: 1px solid white;
+        }
+
+        /* Light Navbar */
+        .light{
+            background-color: white;
+            color: black;
+        }
+
+        .light .search-box button{
+            background-color: white;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Dark Navbar -->
+    <div class="navbar dark">
+        <div class="nav-left">
+            <a href="">Brand</a>
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Products</a>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <button>Search</button>
+        </div>
+    </div>
+
+ <br>
+    <!-- Gradient Navbar -->
+    <div class="navbar gradient">
+        <div class="nav-left">
+            <a href="">Brand</a>
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Products</a>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <button>Search</button>
+        </div>
+    </div>
+
+ <br>
+    <!-- Light Navbar -->
+    <div class="navbar light">
+        <div class="nav-left">
+            <a href="">Brand</a>
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Products</a>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <button style="border: 1px solid black;">Search</button>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
